@@ -1,0 +1,12 @@
+chmod +x script.sh
+
+Running chmod +x script.sh is the "magic key" in Linux. It transforms a plain text file into an executable program.
+
+By default, when you create a file in Linux, the system treats it as data (like a document) for security reasons. 
+
+You have to explicitly tell the system, "I trust this file to run code."
+
+
+Before: -rw-r--r-- (You can read and write, but not run).
+
+After: -rwxr-xr-x (The x appears, meaning it is now executable).

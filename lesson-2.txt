@@ -1,0 +1,29 @@
+1. ls -a (The "All" Flag)
+
+This is the most frequent use. By default, the ls (list) command hides any file starting with a dot (e.g., .bashrc or .config). These are "hidden" configuration files.
+
+    What it does: Shows all files, including the hidden ones.
+
+    The Result: You'll see . (current directory) and .. (parent directory) plus all your secret config files.
+
+2. uname -a (The "All Information" Flag)
+
+If you want to know everything about the system you’re standing on, this is the go-to command.
+
+    What it does: Prints all system information.
+
+    The Result: It gives you the Kernel version, the machine architecture (like x86_64), the hostname, and the operating system name in one long string.
+
+3. alias -a (The "Apply to All" Flag)
+
+While less common for beginners, some shells use -a with the alias command.
+
+    What it does: In specific contexts, it can be used to list or remove all currently defined aliases (shortcuts like ll for ls -l).
+
+4. grep -a (The "Process as Text" Flag)
+
+Sometimes you try to search a file, and grep yells at you because it thinks the file is "binary" (like an image or a compiled program).
+
+    What it does: Tells grep to treat a binary file as if it were text.
+
+    The Result: It forces the search to happen anyway, even if the output looks like gibberish.

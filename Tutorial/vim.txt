@@ -1,0 +1,27 @@
+sudo apt install vim
+
+vim 
+
+or vim file.txt (create or open a existing file)
+
+:wq + enter (to quit vim) -> that write save and quit 
+
+:w   to save and later use :q to quit
+
+:q (sometimes)
+
+
+
+demo 
+
+dwaipayandas@dwaipayandas-Inspiron-15-3520:~$ vim file1.txt
+dwaipayandas@dwaipayandas-Inspiron-15-3520:~$ cat file1.txt
+jevjee eyydyedfdyed ydyedegdyed  ydgyegdyd
+lorem25
+////
+
+what the heelll no gooood :i
+
+(create new bash sscript using vim editor or neovim etc)
+ 
+ also we can create and run programs like .c , .py , .cpp etc

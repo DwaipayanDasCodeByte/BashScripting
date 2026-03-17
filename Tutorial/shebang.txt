@@ -1,0 +1,30 @@
+
+In the world of scripts, the Shebang (also known as a hash-bang) is the very first line of a text file. It tells the operating system exactly which interpreter should be used to run the code inside that file.
+
+Without a shebang, the system might try to run a Python script as a Bash script, or a Node.js script as a Ruby script, which would lead to a lot of errors.
+1. The Anatomy of a Shebang
+
+The name comes from its two characters:
+
+    # (The sharp or hash)
+
+    ! (The bang or exclamation point)
+
+It is followed by the absolute path to the program that will execute the script.
+2. Common Examples
+
+Depending on what language you are writing in, your first line in Vim will look different:
+
+    For Bash scripts:
+    #!/bin/bash
+
+    For Python scripts:
+    #!/usr/bin/python3
+
+    For Node.js scripts:
+    #!/usr/bin/node
+
+
+some use the very common one #!/usr/bin/env python3  
+
+Before starting if we add #!/bin/bash for each bash file then we dont need the .sh extension anymore we can still run it 

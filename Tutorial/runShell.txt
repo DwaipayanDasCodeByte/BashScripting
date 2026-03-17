@@ -1,0 +1,5 @@
+Hello! Friends clone the repo and use this commands in your terminal to run he '.sh' files.
+In place of your_script keep the file name u want to run 
+
+chmod +x your_script.sh
+./your_script.sh
